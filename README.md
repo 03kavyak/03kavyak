@@ -176,5 +176,5 @@ and turning ideas into practical solutions.
 
 ### ⭐ Thanks for visiting my profile!
 
-**Code • Learn • Build • Improve 🚀**## Hi there 👋
+**Code • Learn • Build • Improve 🚀**
 
